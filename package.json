@@ -1,0 +1,16 @@
+{
+  "name": "projeto-backend",
+  "version": "1.0.0",
+  "description": "API Node.js integrada ao Supabase",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0"
+  }
+}
